@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="196" viewBox="0 0 1200 196" role="img" aria-label="Five print-safe academic color palettes">
+  <rect width="1200" height="196" rx="14" fill="#F4F8FB" stroke="#D5E3EE" stroke-width="1.2"/>
+  <g font-family="Segoe UI, Arial, Helvetica, sans-serif">
+    <!-- 1. Ocean Steel Blue -->
+    <g transform="translate(22, 20)">
+      <rect width="218" height="156" rx="10" fill="#FFFFFF" stroke="#DCE8F1" stroke-width="1"/>
+      <rect width="218" height="44" rx="10" fill="#154369"/>
+      <rect y="30" width="218" height="14" fill="#154369"/>
+      <rect x="14" y="14" width="60" height="6" rx="3" fill="#FFFFFF"/>
+      <rect x="14" y="25" width="38" height="4" rx="2" fill="#EDA95B"/>
+      <text x="14" y="66" font-size="13.5" font-weight="700" fill="#173247">Ocean Steel Blue</text>
+      <text x="14" y="83" font-size="10.5" fill="#526C80">Mechanical / Aero / Energy</text>
+      <g transform="translate(14, 98)">
+        <rect x="0" y="0" width="34" height="24" rx="5" fill="#E4EFF8" stroke="#CFE0EE" stroke-width="0.8"/>
+        <rect x="39" y="0" width="34" height="24" rx="5" fill="#7F9AB2"/>
+        <rect x="78" y="0" width="34" height="24" rx="5" fill="#3C82BB"/>
+        <rect x="117" y="0" width="34" height="24" rx="5" fill="#154369"/>
+        <rect x="156" y="0" width="34" height="24" rx="5" fill="#9A4319"/>
+      </g>
+      <text x="14" y="141" font-size="9.5" fill="#647D90">Default baseline (B1 / B3)</text>
+    </g>
+
+    <!-- 2. Clean Energy Forest -->
+    <g transform="translate(256, 20)">
+      <rect width="218" height="156" rx="10" fill="#FFFFFF" stroke="#DCE8F1" stroke-width="1"/>
+      <rect width="218" height="44" rx="10" fill="#1B4332"/>
+      <rect y="30" width="218" height="14" fill="#1B4332"/>
+      <rect x="14" y="14" width="60" height="6" rx="3" fill="#FFFFFF"/>
+      <rect x="14" y="25" width="38" height="4" rx="2" fill="#DDA15E"/>
+      <text x="14" y="66" font-size="13.5" font-weight="700" fill="#1E2E26">Clean Energy Forest</text>
+      <text x="14" y="83" font-size="10.5" fill="#4E6258">Sustainability / Civil / Solar</text>
+      <g transform="translate(14, 98)">
+        <rect x="0" y="0" width="34" height="24" rx="5" fill="#EBF0EC" stroke="#D1DDD4" stroke-width="0.8"/>
+        <rect x="39" y="0" width="34" height="24" rx="5" fill="#84A59D"/>
+        <rect x="78" y="0" width="34" height="24" rx="5" fill="#40916C"/>
+        <rect x="117" y="0" width="34" height="24" rx="5" fill="#1B4332"/>
+        <rect x="156" y="0" width="34" height="24" rx="5" fill="#8F5B1E"/>
+      </g>
+      <text x="14" y="141" font-size="9.5" fill="#607368">Calm matte green + ochre</text>
+    </g>
+
+    <!-- 3. Materials Terracotta -->
+    <g transform="translate(490, 20)">
+      <rect width="218" height="156" rx="10" fill="#FFFFFF" stroke="#DCE8F1" stroke-width="1"/>
+      <rect width="218" height="44" rx="10" fill="#5C342A"/>
+      <rect y="30" width="218" height="14" fill="#5C342A"/>
+      <rect x="14" y="14" width="60" height="6" rx="3" fill="#FFFFFF"/>
+      <rect x="14" y="25" width="38" height="4" rx="2" fill="#C98A5B"/>
+      <text x="14" y="66" font-size="13.5" font-weight="700" fill="#2C221E">Materials Terracotta</text>
+      <text x="14" y="83" font-size="10.5" fill="#64544E">Materials / Architecture</text>
+      <g transform="translate(14, 98)">
+        <rect x="0" y="0" width="34" height="24" rx="5" fill="#F3EFEA" stroke="#DFD5C9" stroke-width="0.8"/>
+        <rect x="39" y="0" width="34" height="24" rx="5" fill="#C4A484"/>
+        <rect x="78" y="0" width="34" height="24" rx="5" fill="#B5654D"/>
+        <rect x="117" y="0" width="34" height="24" rx="5" fill="#5C2E24"/>
+        <rect x="156" y="0" width="34" height="24" rx="5" fill="#244B5C"/>
+      </g>
+      <text x="14" y="141" font-size="9.5" fill="#786862">Warm sand + slate contrast</text>
+    </g>
+
+    <!-- 4. Electronics Indigo -->
+    <g transform="translate(724, 20)">
+      <rect width="218" height="156" rx="10" fill="#FFFFFF" stroke="#DCE8F1" stroke-width="1"/>
+      <rect width="218" height="44" rx="10" fill="#1F2552"/>
+      <rect y="30" width="218" height="14" fill="#1F2552"/>
+      <rect x="14" y="14" width="60" height="6" rx="3" fill="#FFFFFF"/>
+      <rect x="14" y="25" width="38" height="4" rx="2" fill="#68B8C7"/>
+      <text x="14" y="66" font-size="13.5" font-weight="700" fill="#1E233A">Electronics Indigo</text>
+      <text x="14" y="83" font-size="10.5" fill="#505873">EE / CS / AI / Control</text>
+      <g transform="translate(14, 98)">
+        <rect x="0" y="0" width="34" height="24" rx="5" fill="#ECEFF6" stroke="#D3D9E8" stroke-width="0.8"/>
+        <rect x="39" y="0" width="34" height="24" rx="5" fill="#94A0C2"/>
+        <rect x="78" y="0" width="34" height="24" rx="5" fill="#4D61AB"/>
+        <rect x="117" y="0" width="34" height="24" rx="5" fill="#1F2552"/>
+        <rect x="156" y="0" width="34" height="24" rx="5" fill="#0F6B75"/>
+      </g>
+      <text x="14" y="141" font-size="9.5" fill="#636B84">Deep indigo + crisp teal</text>
+    </g>
+
+    <!-- 5. Biomedical Teal -->
+    <g transform="translate(958, 20)">
+      <rect width="218" height="156" rx="10" fill="#FFFFFF" stroke="#DCE8F1" stroke-width="1"/>
+      <rect width="218" height="44" rx="10" fill="#0E444D"/>
+      <rect y="30" width="218" height="14" fill="#0E444D"/>
+      <rect x="14" y="14" width="60" height="6" rx="3" fill="#FFFFFF"/>
+      <rect x="14" y="25" width="38" height="4" rx="2" fill="#E08B6D"/>
+      <text x="14" y="66" font-size="13.5" font-weight="700" fill="#173236">Biomedical Teal</text>
+      <text x="14" y="83" font-size="10.5" fill="#49656A">Biomed / Chemistry / Lab</text>
+      <g transform="translate(14, 98)">
+        <rect x="0" y="0" width="34" height="24" rx="5" fill="#EBF3F4" stroke="#CEE0E2" stroke-width="0.8"/>
+        <rect x="39" y="0" width="34" height="24" rx="5" fill="#84B3B8"/>
+        <rect x="78" y="0" width="34" height="24" rx="5" fill="#2B8A96"/>
+        <rect x="117" y="0" width="34" height="24" rx="5" fill="#0E444D"/>
+        <rect x="156" y="0" width="34" height="24" rx="5" fill="#9A4E3A"/>
+      </g>
+      <text x="14" y="141" font-size="9.5" fill="#5D787D">Clean clinical teal + coral</text>
+    </g>
+  </g>
+</svg>
