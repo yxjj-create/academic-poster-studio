@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local generated outputs / private drafts
+output/
+outputs/
+submission_bundle/
+archive/
+*.pdf
+*.pptx
+*.docx
+qa_magnifier*.png
+*_300dpi_Print.png
